@@ -1,0 +1,98 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>طاها | فیلم‌برداری تبلیغاتی و مراسم</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="hero">
+    <div class="hero-content">
+        <h1>طاها</h1>
+        <p>فیلم‌برداری تبلیغاتی و مراسم</p>
+        <div class="hero-buttons">
+            <a href="#services" class="btn dark">خدمات</a>
+            <a href="#contact" class="btn light">تماس</a>
+        </div>
+    </div>
+</header>
+
+<!-- About -->
+<section class="about">
+    <h2>درباره من</h2>
+    <p>
+        من طاها هستم، فیلم‌بردار و تولیدکننده محتوای تبلیغاتی و مراسم.
+        تمرکز من روی ساخت تصویرهایی است که حس، کیفیت و ماندگاری را
+        هم‌زمان منتقل می‌کنند.
+    </p>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+    <h2>خدمات</h2>
+    <div class="service-grid">
+
+        <div class="card">
+            <h3>فیلم‌برداری تبلیغاتی ۳۰ ثانیه‌ای</h3>
+            <p>مناسب اینستاگرام و تبلیغات سریع</p>
+            <span>قیمت: تماس بگیرید</span>
+        </div>
+
+        <div class="card">
+            <h3>فیلم‌برداری تبلیغاتی ۱ دقیقه‌ای</h3>
+            <p>سناریو محور و برندینگ</p>
+            <span>قیمت: تماس بگیرید</span>
+        </div>
+
+        <div class="card">
+            <h3>فیلم‌برداری تبلیغاتی + تدوین</h3>
+            <p>ادیت حرفه‌ای و رنگ سینمایی</p>
+            <span>قیمت: تماس بگیرید</span>
+        </div>
+
+        <div class="card">
+            <h3>فیلم‌برداری عروسی</h3>
+            <p>ثبت کامل مراسم با نگاه احساسی</p>
+            <span>قیمت: تماس بگیرید</span>
+        </div>
+
+        <div class="card">
+            <h3>فیلم‌برداری عروسی + تدوین</h3>
+            <p>کلیپ سینمایی اختصاصی</p>
+            <span>قیمت: تماس بگیرید</span>
+        </div>
+
+        <div class="card">
+            <h3>عکاسی عروسی</h3>
+            <p>عکاسی حرفه‌ای همراه با ادیت</p>
+            <span>قیمت: تماس بگیرید</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section class="portfolio">
+    <h2>نمونه‌کارها</h2>
+    <p class="placeholder">نمونه‌کارها به‌زودی اضافه می‌شوند</p>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>تماس با من</h2>
+    <p>برای مشاوره و ثبت پروژه با من در تماس باشید</p>
+    <a href="tel:09123456789" class="btn dark">تماس تلفنی</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 — Taha | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
